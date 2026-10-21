@@ -2,7 +2,7 @@
 This open source Spelling Bee allows you to play the day's actual New York Times Spelling Bee without a New York Times account.  How is this possible?  All the information to play the game is present in the source code of the "demo" page that NYT serves even to people without accounts.  I take that data and spin up a game!
 
 
-This version allows you to log in, see the progress of others playing the same installation of the game, and continue your play on a different machine. 
+This version allows you to log in, see the progress of others playing the same installation of the game, and continue your play on different machines you throughout the day if you log yourself in (or are logged in). 
 
 
 ![alt text](spellingbee_screengrab.jpg?raw=true)
