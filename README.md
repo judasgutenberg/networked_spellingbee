@@ -28,7 +28,7 @@ As with my "Simple Spelling Bee" repo, this code uses no frameworks or Javascrip
 Because my wife Gretchen and I kept seeing an extra "a" that wasn't there in the word "pangram," I have used the term "panagram" for that concept in my version of the game.
 
 
-Note: this version caches data from the New York Times to a file, so you might encounter permission problems that will cause the page not to render. If so, liberalize the write permissions in the directory this code is served from. Or alter the path of the cached file and liberalize the permissions that points to.
+Note: this version caches data from the New York Times to a file, so in your own installation you might encounter permission problems that will cause the page not to render. If so, liberalize the write permissions in the directory this code is served from. Or alter the path of the cached file and liberalize the permissions that points to.
 
 # Known Bugs #
 1. Some of the messages you get when you attempt to play a non-word or word you've already played do not make grammatical sense or are inappropriate for the context.  At this point I kind of like the awkwardness, which reminds me of poorly-translated Japanese videogames.
